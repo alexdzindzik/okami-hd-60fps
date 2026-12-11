@@ -1,0 +1,6 @@
+/target
+*.zip
+*.log
+okami_60fps.ini
+.DS_Store
+Thumbs.db
